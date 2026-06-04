@@ -1,8 +1,9 @@
 services:
   - type: web
-    name: math-bot
+    name: math-bot-v22
     env: python
     plan: free
+    region: oregon
     buildCommand: pip install -r requirements.txt
     startCommand: python bot.py
     envVars:
