@@ -127,7 +127,6 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     await update.message.reply_text(reply)
 
-    # якщо завершив всі задачі
     if data["index"] == 4:
         await update.message.reply_text(
             f"🎯 Результат: {scores[user]} / 4"
@@ -164,7 +163,7 @@ def main():
 
     print("Bot started")
 
-app.run_polling(drop_pending_updates=True)
+    app.run_polling(drop_pending_updates=True)
 
 
 if __name__ == "__main__":
